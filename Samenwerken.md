@@ -1,2 +1,2 @@
-Ik heb gemerkt dat het nog lastig is om samen te werken zonder duidelijk afspraken te maken over wat voor styling er gebruikt moet worden.
+Ik heb merkte dat het nog lastig is om samen te werken zonder duidelijk afspraken te maken over wat voor styling er gebruikt moet worden.
 Maar tristan heeft me veel geholpen, en dat ging best wel goed, hij heeft me veel onderdelen uitgelegd

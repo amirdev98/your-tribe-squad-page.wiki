@@ -1,4 +1,4 @@
-# Voorafgaand aan het bouwen hebben we onderling besproken wie welke onderdeel zou pakken aan de hand van onze gemaakte sketches. Via Github hebben we in het project leden aan taken kunnen koppelen. Daarbij is voor ieder onderdeel een aparte branch onstaan, zodat ieder onderdeel apart gepusht kon worden zonder dat we meteen in de problemen zouden komen. Met 4 branches zijn we aan de gang gegaan met het bouwen van onze squad-page.
+Voorafgaand aan het bouwen hebben we onderling besproken wie welke onderdeel zou pakken aan de hand van onze gemaakte sketches. Via Github hebben we in het project leden aan taken kunnen koppelen. Daarbij is voor ieder onderdeel een aparte branch onstaan, zodat ieder onderdeel apart gepusht kon worden zonder dat we meteen in de problemen zouden komen. Met 4 branches zijn we aan de gang gegaan met het bouwen van onze squad-page.
 
 ![image](https://user-images.githubusercontent.com/81859699/197993029-b81a347f-1529-477b-893e-c0d2165dc2e6.png)
 

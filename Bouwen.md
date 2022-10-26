@@ -8,4 +8,4 @@ Voor het uitdelen van onze taken waren we nog wel even aan het experimenteren. W
 
 # Individueel Amir
 
-Ik moest een <section> en een <nav> gaan maken
+Ik moest een section en een nav gaan maken

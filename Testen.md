@@ -1,0 +1,1 @@
+Testen hebben we gedaan door te vragen of anderen de site hetzelfde ervoeren als wij dat deden. Denk hierbij aan knoppen die doen wat ze horen te doen en linkjes die goed doorverwijzen.

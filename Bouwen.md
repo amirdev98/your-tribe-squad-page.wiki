@@ -18,3 +18,13 @@ Dit is de HTML die ik heb gemaakt
 </section>
 ```
 
+```css
+html {
+  scroll-behavior: smooth;
+  overflow: scroll;
+}
+  h1, body{
+    font-family: Fira Sans Medium;
+  }
+```
+

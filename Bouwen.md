@@ -12,7 +12,7 @@ Ik moest een section en een nav gaan maken
 
 
 Dit is de HTML die ik heb gemaakt
-```
+```html
 <section>
 <h2>title</h2>
 </section>
